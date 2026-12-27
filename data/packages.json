@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:16:52.764Z",
+ "generated": "2026-12-27T19:41:10.319Z",
  "stylelint": {
   "latest": "18.3.0",
   "checkedAgainst": [
@@ -7,39 +7,39 @@
    "18.2.0"
   ]
  },
- "candidates": 1549,
+ "candidates": 1551,
  "summary": {
   "packages": 300,
-  "weekly": 53950249,
+  "weekly": 46567426,
   "byVerdict": {
    "breaks": {
-    "count": 29,
-    "weekly": 435402
+    "count": 30,
+    "weekly": 349914
    },
    "silent": {
-    "count": 6,
-    "weekly": 16243
+    "count": 5,
+    "weekly": 14788
    },
    "peer": {
     "count": 83,
-    "weekly": 2618499
+    "weekly": 2247987
    },
    "check": {
     "count": 21,
-    "weekly": 1187107
+    "weekly": 1018520
    },
    "ready": {
     "count": 114,
-    "weekly": 49066272
+    "weekly": 42376180
    },
    "no-peer": {
     "count": 47,
-    "weekly": 626726
+    "weekly": 560037
    }
   },
   "byKind": {
-   "config": 183,
-   "plugin": 106,
+   "config": 184,
+   "plugin": 105,
    "tool": 11
   }
  },
@@ -54,7 +54,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 10230605
+   "weekly": 9374695
   },
   {
    "name": "stylelint-config-standard",
@@ -66,19 +66,19 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 8721059
+   "weekly": 7493175
   },
   {
    "name": "stylelint-scss",
    "kind": "plugin",
-   "version": "7.5.0",
-   "published": "2026-11-12T16:18:31.677Z",
+   "version": "7.6.1",
+   "published": "2026-12-27T14:27:22.941Z",
    "repository": "https://github.com/stylelint-scss/stylelint-scss",
    "peer": "^16.8.2 || ^17.0.0 || ^18.0.0",
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 6512846
+   "weekly": 5254333
   },
   {
    "name": "stylelint-config-recommended-scss",
@@ -90,7 +90,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 4757356
+   "weekly": 3882992
   },
   {
    "name": "stylelint-config-standard-scss",
@@ -102,7 +102,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 3681419
+   "weekly": 2976912
   },
   {
    "name": "stylelint-order",
@@ -114,7 +114,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 3146838
+   "weekly": 2635221
   },
   {
    "name": "ultracite",
@@ -126,7 +126,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 2563198
+   "weekly": 2588043
   },
   {
    "name": "stylelint-declaration-strict-value",
@@ -138,19 +138,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 1239968
-  },
-  {
-   "name": "stylelint-prettier",
-   "kind": "plugin",
-   "version": "5.1.0",
-   "published": "2026-11-08T00:40:04.328Z",
-   "repository": "https://github.com/prettier/stylelint-prettier",
-   "peer": ">=16.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 1047169
+   "weekly": 1093434
   },
   {
    "name": "stylelint-config-html",
@@ -162,7 +150,19 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 1002217
+   "weekly": 892605
+  },
+  {
+   "name": "stylelint-prettier",
+   "kind": "plugin",
+   "version": "5.1.0",
+   "published": "2026-11-08T00:40:04.328Z",
+   "repository": "https://github.com/prettier/stylelint-prettier",
+   "peer": ">=16.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 851817
   },
   {
    "name": "@stylistic/stylelint-plugin",
@@ -174,19 +174,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 930354
-  },
-  {
-   "name": "stylelint-config-css-modules",
-   "kind": "config",
-   "version": "4.7.0",
-   "published": "2026-12-05T10:16:41.008Z",
-   "repository": "https://github.com/pascalduez/stylelint-config-css-modules",
-   "peer": "^14.5.1 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 744901
+   "weekly": 757071
   },
   {
    "name": "stylelint-config-recess-order",
@@ -198,7 +186,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 740859
+   "weekly": 672578
   },
   {
    "name": "stylelint-config-recommended-vue",
@@ -210,7 +198,19 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 698010
+   "weekly": 607547
+  },
+  {
+   "name": "stylelint-config-css-modules",
+   "kind": "config",
+   "version": "4.7.0",
+   "published": "2026-12-05T10:16:41.008Z",
+   "repository": "https://github.com/pascalduez/stylelint-config-css-modules",
+   "peer": "^14.5.1 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 595238
   },
   {
    "name": "stylelint-config-prettier",
@@ -222,7 +222,7 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 598319
+   "weekly": 508967
   },
   {
    "name": "stylelint-no-unsupported-browser-features",
@@ -241,7 +241,7 @@
     }
    ],
    "verdict": "check",
-   "weekly": 535060
+   "weekly": 442236
   },
   {
    "name": "stylelint-use-logical",
@@ -253,7 +253,7 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 522038
+   "weekly": 416109
   },
   {
    "name": "stylelint-config-sass-guidelines",
@@ -265,19 +265,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 421553
-  },
-  {
-   "name": "stylelint-value-no-unknown-custom-properties",
-   "kind": "plugin",
-   "version": "7.0.0",
-   "published": "2026-11-29T20:19:28.116Z",
-   "repository": "https://github.com/csstools/stylelint-value-no-unknown-custom-properties",
-   "peer": "> 18",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 333460
+   "weekly": 325936
   },
   {
    "name": "stylelint-config-styled-components",
@@ -289,7 +277,19 @@
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
-   "weekly": 327175
+   "weekly": 291996
+  },
+  {
+   "name": "stylelint-value-no-unknown-custom-properties",
+   "kind": "plugin",
+   "version": "7.0.0",
+   "published": "2026-11-29T20:19:28.116Z",
+   "repository": "https://github.com/csstools/stylelint-value-no-unknown-custom-properties",
+   "peer": "> 18",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 277945
   },
   {
    "name": "stylelint-config-prettier-scss",
@@ -301,7 +301,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 313056
+   "weekly": 265096
   },
   {
    "name": "@wordpress/stylelint-config",
@@ -332,19 +332,7 @@
     }
    ],
    "verdict": "check",
-   "weekly": 268829
-  },
-  {
-   "name": "stylelint-webpack-plugin",
-   "kind": "tool",
-   "version": "5.1.0",
-   "published": "2026-02-04T13:30:13.364Z",
-   "repository": "https://github.com/webpack/stylelint-webpack-plugin",
-   "peer": "^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 218189
+   "weekly": 225929
   },
   {
    "name": "stylelint-declaration-block-no-ignored-properties",
@@ -356,31 +344,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 215071
-  },
-  {
-   "name": "stylelint-config-tailwindcss",
-   "kind": "config",
-   "version": "1.0.1",
-   "published": "2026-01-08T03:10:40.012Z",
-   "repository": "https://github.com/zhilidali/stylelint-config-tailwindcss",
-   "peer": ">=13.13.1",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 214738
-  },
-  {
-   "name": "stylelint-config-idiomatic-order",
-   "kind": "config",
-   "version": "10.0.0",
-   "published": "2023-12-09T11:15:33.370Z",
-   "repository": "https://github.com/ream88/stylelint-config-idiomatic-order",
-   "peer": ">=11",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 213159
+   "weekly": 195093
   },
   {
    "name": "stylelint-selector-bem-pattern",
@@ -392,7 +356,43 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 212671
+   "weekly": 187239
+  },
+  {
+   "name": "stylelint-config-tailwindcss",
+   "kind": "config",
+   "version": "1.0.1",
+   "published": "2026-01-08T03:10:40.012Z",
+   "repository": "https://github.com/zhilidali/stylelint-config-tailwindcss",
+   "peer": ">=13.13.1",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 177647
+  },
+  {
+   "name": "stylelint-config-idiomatic-order",
+   "kind": "config",
+   "version": "10.0.0",
+   "published": "2023-12-09T11:15:33.370Z",
+   "repository": "https://github.com/ream88/stylelint-config-idiomatic-order",
+   "peer": ">=11",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 176433
+  },
+  {
+   "name": "stylelint-webpack-plugin",
+   "kind": "tool",
+   "version": "5.1.0",
+   "published": "2026-02-04T13:30:13.364Z",
+   "repository": "https://github.com/webpack/stylelint-webpack-plugin",
+   "peer": "^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 176105
   },
   {
    "name": "stylelint-config-clean-order",
@@ -404,7 +404,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 190774
+   "weekly": 173427
   },
   {
    "name": "stylelint-use-logical-spec",
@@ -416,50 +416,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 149894
-  },
-  {
-   "name": "@stylistic/stylelint-config",
-   "kind": "config",
-   "version": "6.1.0",
-   "published": "2026-11-11T10:47:35.568Z",
-   "repository": "https://github.com/stylelint-stylistic/stylelint-config",
-   "peer": "^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 144240
-  },
-  {
-   "name": "stylelint-config-standard-vue",
-   "kind": "config",
-   "version": "2.0.0",
-   "published": "2026-08-01T06:10:23.417Z",
-   "repository": "https://github.com/ota-meshi/stylelint-config-standard-vue",
-   "peer": ">=16.0.0",
-   "peerOk": true,
-   "findings": [
-    {
-     "rule": "locator-subpath",
-     "severity": "warning",
-     "file": "scss/index.js",
-     "line": 11
-    }
-   ],
-   "verdict": "check",
-   "weekly": 137395
-  },
-  {
-   "name": "stylelint-config-twbs-bootstrap",
-   "kind": "config",
-   "version": "16.1.0",
-   "published": "2025-06-13T17:51:20.363Z",
-   "repository": "https://github.com/twbs/stylelint-config-twbs-bootstrap",
-   "peer": "^16.11.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 127636
+   "weekly": 149534
   },
   {
    "name": "stylelint-csstree-validator",
@@ -471,7 +428,19 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 125169
+   "weekly": 126126
+  },
+  {
+   "name": "@stylistic/stylelint-config",
+   "kind": "config",
+   "version": "6.1.0",
+   "published": "2026-11-11T10:47:35.568Z",
+   "repository": "https://github.com/stylelint-stylistic/stylelint-config",
+   "peer": "^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 120644
   },
   {
    "name": "stylelint-less",
@@ -490,50 +459,38 @@
     }
    ],
    "verdict": "check",
-   "weekly": 121113
+   "weekly": 119018
   },
   {
-   "name": "stylelint-plugin-logical-css",
-   "kind": "plugin",
-   "version": "2.1.1",
-   "published": "2026-11-17T11:18:12.604Z",
-   "repository": "https://github.com/yuschick/stylelint-plugin-logical-css",
-   "peer": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0",
-   "peerOk": true,
+   "name": "stylelint-config-twbs-bootstrap",
+   "kind": "config",
+   "version": "16.1.0",
+   "published": "2025-06-13T17:51:20.363Z",
+   "repository": "https://github.com/twbs/stylelint-config-twbs-bootstrap",
+   "peer": "^16.11.0",
+   "peerOk": false,
    "findings": [],
-   "verdict": "ready",
-   "weekly": 114489
+   "verdict": "peer",
+   "weekly": 117024
   },
   {
-   "name": "@shopify/stylelint-plugin",
-   "kind": "plugin",
-   "version": "15.0.2",
-   "published": "2025-03-21T02:30:02.289Z",
-   "repository": "https://github.com/Shopify/web-configs",
+   "name": "stylelint-config-standard-vue",
+   "kind": "config",
+   "version": "2.0.0",
+   "published": "2026-08-01T06:10:23.417Z",
+   "repository": "https://github.com/ota-meshi/stylelint-config-standard-vue",
    "peer": ">=16.0.0",
    "peerOk": true,
    "findings": [
     {
-     "rule": "removed-rule",
-     "severity": "error",
-     "file": "index.js",
-     "line": 90
-    },
-    {
-     "rule": "locator-path",
-     "severity": "error",
-     "file": "index.js",
-     "line": 2
-    },
-    {
-     "rule": "locator-path",
-     "severity": "error",
-     "file": "prettier.js",
-     "line": 3
+     "rule": "locator-subpath",
+     "severity": "warning",
+     "file": "scss/index.js",
+     "line": 11
     }
    ],
-   "verdict": "breaks",
-   "weekly": 112106
+   "verdict": "check",
+   "weekly": 114212
   },
   {
    "name": "stylelint-stylus",
@@ -666,7 +623,19 @@
     }
    ],
    "verdict": "breaks",
-   "weekly": 110105
+   "weekly": 105597
+  },
+  {
+   "name": "stylelint-plugin-logical-css",
+   "kind": "plugin",
+   "version": "2.1.1",
+   "published": "2026-11-17T11:18:12.604Z",
+   "repository": "https://github.com/yuschick/stylelint-plugin-logical-css",
+   "peer": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 104770
   },
   {
    "name": "stylelint-config-prestashop",
@@ -678,19 +647,50 @@
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
-   "weekly": 93666
+   "weekly": 86666
   },
   {
-   "name": "stylelint-config-recommended-less",
-   "kind": "config",
-   "version": "5.1.0",
-   "published": "2026-12-11T19:10:33.421Z",
-   "repository": "https://github.com/stylelint-less/stylelint-less",
-   "peer": "^18",
+   "name": "stylelint-high-performance-animation",
+   "kind": "plugin",
+   "version": "2.1.0",
+   "published": "2026-11-12T17:33:42.722Z",
+   "repository": "https://github.com/kristerkari/stylelint-high-performance-animation",
+   "peer": "^17.0.0 || ^18.0.0",
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 73108
+   "weekly": 69936
+  },
+  {
+   "name": "@shopify/stylelint-plugin",
+   "kind": "plugin",
+   "version": "15.0.2",
+   "published": "2025-03-21T02:30:02.289Z",
+   "repository": "https://github.com/Shopify/web-configs",
+   "peer": ">=16.0.0",
+   "peerOk": true,
+   "findings": [
+    {
+     "rule": "removed-rule",
+     "severity": "error",
+     "file": "index.js",
+     "line": 90
+    },
+    {
+     "rule": "locator-path",
+     "severity": "error",
+     "file": "index.js",
+     "line": 2
+    },
+    {
+     "rule": "locator-path",
+     "severity": "error",
+     "file": "prettier.js",
+     "line": 3
+    }
+   ],
+   "verdict": "breaks",
+   "weekly": 63507
   },
   {
    "name": "stylelint-config-rational-order",
@@ -709,7 +709,19 @@
     }
    ],
    "verdict": "breaks",
-   "weekly": 69485
+   "weekly": 63232
+  },
+  {
+   "name": "stylelint-plugin-use-baseline",
+   "kind": "plugin",
+   "version": "1.6.0",
+   "published": "2026-12-27T16:28:05.961Z",
+   "repository": "https://github.com/ryo-manba/stylelint-plugin-use-baseline",
+   "peer": "^16.0.2 || ^17.0.0 || ^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 62794
   },
   {
    "name": "@csstools/stylelint-formatter-github",
@@ -721,43 +733,36 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 69176
+   "weekly": 58979
   },
   {
-   "name": "stylelint-config-property-sort-order-smacss",
+   "name": "systomic",
+   "kind": "plugin",
+   "version": "0.6.0",
+   "published": "2026-12-15T13:57:48.758Z",
+   "repository": "https://github.com/iduuck/systomic",
+   "peer": ">=16",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "preview": {
+    "tag": "next",
+    "version": "1.0.0-alpha.1",
+    "verdict": "no-peer"
+   },
+   "weekly": 58233
+  },
+  {
+   "name": "stylelint-config-recommended-less",
    "kind": "config",
-   "version": "12.0.0",
-   "published": "2026-11-29T18:23:30.223Z",
-   "repository": "https://github.com/cahamilton/stylelint-config-property-sort-order-smacss",
-   "peer": "^18.0.0",
+   "version": "5.1.0",
+   "published": "2026-12-11T19:10:33.421Z",
+   "repository": "https://github.com/stylelint-less/stylelint-less",
+   "peer": "^18",
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 67436
-  },
-  {
-   "name": "stylelint-plugin-use-baseline",
-   "kind": "plugin",
-   "version": "1.5.0",
-   "published": "2026-11-24T16:28:29.873Z",
-   "repository": "https://github.com/ryo-manba/stylelint-plugin-use-baseline",
-   "peer": "^16.0.2 || ^17.0.0 || ^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 63210
-  },
-  {
-   "name": "stylelint-high-performance-animation",
-   "kind": "plugin",
-   "version": "2.1.0",
-   "published": "2026-11-12T17:33:42.722Z",
-   "repository": "https://github.com/kristerkari/stylelint-high-performance-animation",
-   "peer": "^17.0.0 || ^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 63041
+   "weekly": 58006
   },
   {
    "name": "@double-great/stylelint-a11y",
@@ -776,24 +781,19 @@
     }
    ],
    "verdict": "check",
-   "weekly": 57429
+   "weekly": 51312
   },
   {
-   "name": "systomic",
-   "kind": "plugin",
-   "version": "0.6.0",
-   "published": "2026-12-15T13:57:48.758Z",
-   "repository": "https://github.com/iduuck/systomic",
-   "peer": ">=16",
+   "name": "stylelint-config-property-sort-order-smacss",
+   "kind": "config",
+   "version": "12.0.0",
+   "published": "2026-11-29T18:23:30.223Z",
+   "repository": "https://github.com/cahamilton/stylelint-config-property-sort-order-smacss",
+   "peer": "^18.0.0",
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "preview": {
-    "tag": "next",
-    "version": "1.0.0-alpha.1",
-    "verdict": "no-peer"
-   },
-   "weekly": 54772
+   "weekly": 50442
   },
   {
    "name": "@nextcloud/stylelint-config",
@@ -812,31 +812,7 @@
     }
    ],
    "verdict": "peer",
-   "weekly": 52804
-  },
-  {
-   "name": "stylelint-config-standard-less",
-   "kind": "config",
-   "version": "5.0.1",
-   "published": "2026-11-30T22:10:03.259Z",
-   "repository": "https://github.com/stylelint-less/stylelint-less",
-   "peer": "^18",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 52664
-  },
-  {
-   "name": "stylelint-browser-compat",
-   "kind": "plugin",
-   "version": "2.1.1",
-   "published": "2026-12-21T01:04:13.990Z",
-   "repository": "https://github.com/3846masa/css-browser-compat",
-   "peer": ">=14.16.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 50057
+   "weekly": 49078
   },
   {
    "name": "stylelint-media-use-custom-media",
@@ -848,7 +824,103 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 49450
+   "weekly": 47617
+  },
+  {
+   "name": "@lobehub/stylelint-config",
+   "kind": "config",
+   "version": "4.0.1",
+   "published": "2026-12-01T14:54:01.582Z",
+   "repository": "https://github.com/lobehub/lobe-lint",
+   "peer": ">=18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 46401
+  },
+  {
+   "name": "@nuxtjs/stylelint-module",
+   "kind": "plugin",
+   "version": "5.2.1",
+   "published": "2025-03-19T14:14:55.844Z",
+   "repository": "https://github.com/nuxt-modules/stylelint",
+   "peer": ">=13",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 46193
+  },
+  {
+   "name": "stylelint-browser-compat",
+   "kind": "plugin",
+   "version": "2.1.2",
+   "published": "2026-12-27T03:47:28.390Z",
+   "repository": "https://github.com/3846masa/css-browser-compat",
+   "peer": ">=14.16.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 44589
+  },
+  {
+   "name": "stylelint-config-standard-less",
+   "kind": "config",
+   "version": "5.0.1",
+   "published": "2026-11-30T22:10:03.259Z",
+   "repository": "https://github.com/stylelint-less/stylelint-less",
+   "peer": "^18",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 40262
+  },
+  {
+   "name": "@gitlab-formatters/stylelint-formatter-gitlab",
+   "kind": "tool",
+   "version": "1.0.2",
+   "published": "2024-06-18T16:59:44.490Z",
+   "repository": null,
+   "peer": ">=14",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 33687
+  },
+  {
+   "name": "@apostrophecms/stylelint-no-mixed-decls",
+   "kind": "plugin",
+   "version": "1.2.0",
+   "published": "2025-09-16T07:26:24.284Z",
+   "repository": "https://github.com/apostrophecms/stylelint-no-mixed-decls",
+   "peer": ">= 16.1.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 32728
+  },
+  {
+   "name": "stylelint-use-nesting",
+   "kind": "plugin",
+   "version": "7.0.0",
+   "published": "2026-11-29T20:17:05.368Z",
+   "repository": "https://github.com/csstools/stylelint-use-nesting",
+   "peer": "> 18",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 30028
+  },
+  {
+   "name": "@jetbrains/stylelint-config",
+   "kind": "config",
+   "version": "5.0.0",
+   "published": "2026-11-24T17:52:03.914Z",
+   "repository": "https://github.com/JetBrains/stylelint-config-jetbrains",
+   "peer": "^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 29224
   },
   {
    "name": "@gitlab/stylelint-config",
@@ -867,43 +939,7 @@
     }
    ],
    "verdict": "breaks",
-   "weekly": 46689
-  },
-  {
-   "name": "@nuxtjs/stylelint-module",
-   "kind": "plugin",
-   "version": "5.2.1",
-   "published": "2025-03-19T14:14:55.844Z",
-   "repository": "https://github.com/nuxt-modules/stylelint",
-   "peer": ">=13",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 44708
-  },
-  {
-   "name": "@gitlab-formatters/stylelint-formatter-gitlab",
-   "kind": "tool",
-   "version": "1.0.2",
-   "published": "2024-06-18T16:59:44.490Z",
-   "repository": null,
-   "peer": ">=14",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 41625
-  },
-  {
-   "name": "stylelint-use-nesting",
-   "kind": "plugin",
-   "version": "7.0.0",
-   "published": "2026-11-29T20:17:05.368Z",
-   "repository": "https://github.com/csstools/stylelint-use-nesting",
-   "peer": "> 18",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 39908
+   "weekly": 27307
   },
   {
    "name": "stylelint-no-unresolved-module",
@@ -915,31 +951,7 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 36901
-  },
-  {
-   "name": "@lobehub/stylelint-config",
-   "kind": "config",
-   "version": "4.0.1",
-   "published": "2026-12-01T14:54:01.582Z",
-   "repository": "https://github.com/lobehub/lobe-lint",
-   "peer": ">=18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 36641
-  },
-  {
-   "name": "@apostrophecms/stylelint-no-mixed-decls",
-   "kind": "plugin",
-   "version": "1.2.0",
-   "published": "2025-09-16T07:26:24.284Z",
-   "repository": "https://github.com/apostrophecms/stylelint-no-mixed-decls",
-   "peer": ">= 16.1.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 32728
+   "weekly": 27297
   },
   {
    "name": "stylelint-declaration-use-variable",
@@ -951,31 +963,7 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 30204
-  },
-  {
-   "name": "@jetbrains/stylelint-config",
-   "kind": "config",
-   "version": "5.0.0",
-   "published": "2026-11-24T17:52:03.914Z",
-   "repository": "https://github.com/JetBrains/stylelint-config-jetbrains",
-   "peer": "^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 29224
-  },
-  {
-   "name": "stylelint-formatter-pretty",
-   "kind": "tool",
-   "version": "5.0.0",
-   "published": "2026-11-22T12:34:41.338Z",
-   "repository": "https://github.com/mrcgrtz/stylelint-formatter-pretty",
-   "peer": ">=18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 27130
+   "weekly": 24995
   },
   {
    "name": "stylelint-config-hudochenkov",
@@ -987,7 +975,7 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 24870
+   "weekly": 24044
   },
   {
    "name": "stylelint-plugin-defensive-css",
@@ -1004,19 +992,7 @@
     "version": "3.0.0-rc.3",
     "verdict": "ready"
    },
-   "weekly": 24153
-  },
-  {
-   "name": "stylelint-test-rule-node",
-   "kind": "plugin",
-   "version": "2.0.0",
-   "published": "2026-11-03T14:12:45.377Z",
-   "repository": "https://github.com/stylelint/stylelint-test-rule-node",
-   "peer": "^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 22126
+   "weekly": 23028
   },
   {
    "name": "@csstools/stylelint-no-at-nest-rule",
@@ -1029,30 +1005,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 21809
-  },
-  {
-   "name": "stylelint-config-wikimedia",
-   "kind": "config",
-   "version": "0.21.1",
-   "published": "2026-12-11T11:36:00.300Z",
-   "repository": "https://github.com/wikimedia/stylelint-config-wikimedia",
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 20271
-  },
-  {
-   "name": "stylelint-react-native",
-   "kind": "plugin",
-   "version": "2.7.0",
-   "published": "2024-01-21T20:06:36.339Z",
-   "repository": "https://github.com/kristerkari/stylelint-react-native",
-   "peer": "^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 20046
   },
   {
    "name": "@studiometa/stylelint-formatter-gitlab",
@@ -1086,6 +1038,18 @@
    "weekly": 19917
   },
   {
+   "name": "stylelint-formatter-pretty",
+   "kind": "tool",
+   "version": "5.0.0",
+   "published": "2026-11-22T12:34:41.338Z",
+   "repository": "https://github.com/mrcgrtz/stylelint-formatter-pretty",
+   "peer": ">=18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 19801
+  },
+  {
    "name": "stylelint-css-modules",
    "kind": "plugin",
    "version": "1.2.2",
@@ -1098,6 +1062,30 @@
    "weekly": 19446
   },
   {
+   "name": "stylelint-test-rule-node",
+   "kind": "plugin",
+   "version": "2.0.0",
+   "published": "2026-11-03T14:12:45.377Z",
+   "repository": "https://github.com/stylelint/stylelint-test-rule-node",
+   "peer": "^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 18787
+  },
+  {
+   "name": "stylelint-react-native",
+   "kind": "plugin",
+   "version": "2.7.0",
+   "published": "2024-01-21T20:06:36.339Z",
+   "repository": "https://github.com/kristerkari/stylelint-react-native",
+   "peer": "^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 18006
+  },
+  {
    "name": "stylelint-8-point-grid",
    "kind": "config",
    "version": "5.0.1",
@@ -1107,50 +1095,7 @@
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 18855
-  },
-  {
-   "name": "stylelint-config-gds",
-   "kind": "config",
-   "version": "3.0.0",
-   "published": "2026-05-29T09:49:31.342Z",
-   "repository": "https://github.com/alphagov/stylelint-config-gds",
-   "peer": "^17.4.0",
-   "peerOk": false,
-   "findings": [
-    {
-     "rule": "locator-path",
-     "severity": "error",
-     "file": "css.js",
-     "line": 6
-    },
-    {
-     "rule": "locator-path",
-     "severity": "error",
-     "file": "scss.js",
-     "line": 6
-    },
-    {
-     "rule": "locator-path",
-     "severity": "error",
-     "file": "scss.js",
-     "line": 6
-    }
-   ],
-   "verdict": "breaks",
-   "weekly": 17939
-  },
-  {
-   "name": "@forsakringskassan/stylelint-config",
-   "kind": "config",
-   "version": "3.6.1",
-   "published": "2026-11-23T20:50:37.763Z",
-   "repository": "https://github.com/Forsakringskassan/stylelint-config",
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 17925
+   "weekly": 17741
   },
   {
    "name": "stylelint-max-lines",
@@ -1194,6 +1139,73 @@
    ],
    "verdict": "breaks",
    "weekly": 17066
+  },
+  {
+   "name": "stylelint-config-wikimedia",
+   "kind": "config",
+   "version": "0.21.1",
+   "published": "2026-12-11T11:36:00.300Z",
+   "repository": "https://github.com/wikimedia/stylelint-config-wikimedia",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "weekly": 16478
+  },
+  {
+   "name": "stylelint-css-modules-no-global-scoped-selector",
+   "kind": "plugin",
+   "version": "1.0.2",
+   "published": "2021-11-06T22:47:41.065Z",
+   "repository": "https://github.com/lmichelin/stylelint-css-modules-no-global-scoped-selector",
+   "peer": "^13.0.0 || ^14.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 15314
+  },
+  {
+   "name": "@gravity-ui/stylelint-config",
+   "kind": "config",
+   "version": "6.0.0",
+   "published": "2026-12-08T15:06:46.109Z",
+   "repository": "https://github.com/gravity-ui/stylelint-config",
+   "peer": "^18.0.0",
+   "peerOk": true,
+   "findings": [
+    {
+     "rule": "locator-subpath",
+     "severity": "warning",
+     "file": "prettier.js",
+     "line": 2
+    }
+   ],
+   "verdict": "check",
+   "weekly": 15008
+  },
+  {
+   "name": "stylelint-config-smarthr",
+   "kind": "config",
+   "version": "3.1.0",
+   "published": "2026-10-20T22:53:18.502Z",
+   "repository": "https://github.com/kufu/tamatebako",
+   "peer": "^16.0.0 || ^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 14946
+  },
+  {
+   "name": "@namics/stylelint-bem",
+   "kind": "plugin",
+   "version": "11.2.1",
+   "published": "2026-12-23T17:12:29.247Z",
+   "repository": "https://github.com/merkle-open/stylelint-bem",
+   "peer": ">=14.0.0 <19.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 14733
   },
   {
    "name": "@shopify/stylelint-polaris",
@@ -1248,86 +1260,19 @@
     }
    ],
    "verdict": "breaks",
-   "weekly": 16119
+   "weekly": 14304
   },
   {
-   "name": "stylelint-config-smarthr",
+   "name": "@forsakringskassan/stylelint-config",
    "kind": "config",
-   "version": "3.1.0",
-   "published": "2026-10-20T22:53:18.502Z",
-   "repository": "https://github.com/kufu/tamatebako",
-   "peer": "^16.0.0 || ^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 15695
-  },
-  {
-   "name": "@gravity-ui/stylelint-config",
-   "kind": "config",
-   "version": "6.0.0",
-   "published": "2026-12-08T15:06:46.109Z",
-   "repository": "https://github.com/gravity-ui/stylelint-config",
-   "peer": "^18.0.0",
-   "peerOk": true,
-   "findings": [
-    {
-     "rule": "locator-subpath",
-     "severity": "warning",
-     "file": "prettier.js",
-     "line": 2
-    }
-   ],
-   "verdict": "check",
-   "weekly": 15612
-  },
-  {
-   "name": "stylelint-css-modules-no-global-scoped-selector",
-   "kind": "plugin",
-   "version": "1.0.2",
-   "published": "2021-11-06T22:47:41.065Z",
-   "repository": "https://github.com/lmichelin/stylelint-css-modules-no-global-scoped-selector",
-   "peer": "^13.0.0 || ^14.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 15314
-  },
-  {
-   "name": "@namics/stylelint-bem",
-   "kind": "plugin",
-   "version": "11.2.1",
-   "published": "2026-12-23T17:12:29.247Z",
-   "repository": "https://github.com/merkle-open/stylelint-bem",
-   "peer": ">=14.0.0 <19.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 14733
-  },
-  {
-   "name": "stylelint-config-concentric-order",
-   "kind": "config",
-   "version": "5.5.0",
-   "published": "2026-03-26T08:09:19.635Z",
-   "repository": "https://github.com/chaucerbao/stylelint-config-concentric-order",
+   "version": "3.6.1",
+   "published": "2026-11-23T20:50:37.763Z",
+   "repository": "https://github.com/Forsakringskassan/stylelint-config",
    "peer": null,
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
-   "weekly": 14155
-  },
-  {
-   "name": "@kong/stylelint-plugin-design-tokens",
-   "kind": "plugin",
-   "version": "2.1.0",
-   "published": "2026-12-10T16:35:51.197Z",
-   "repository": "https://github.com/Kong/design-tokens",
-   "peer": ">=14.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 13908
+   "weekly": 14059
   },
   {
    "name": "stylelint-semantic-groups",
@@ -1342,6 +1287,61 @@
    "weekly": 12952
   },
   {
+   "name": "stylelint-config-gds",
+   "kind": "config",
+   "version": "3.0.0",
+   "published": "2026-05-29T09:49:31.342Z",
+   "repository": "https://github.com/alphagov/stylelint-config-gds",
+   "peer": "^17.4.0",
+   "peerOk": false,
+   "findings": [
+    {
+     "rule": "locator-path",
+     "severity": "error",
+     "file": "css.js",
+     "line": 6
+    },
+    {
+     "rule": "locator-path",
+     "severity": "error",
+     "file": "scss.js",
+     "line": 6
+    },
+    {
+     "rule": "locator-path",
+     "severity": "error",
+     "file": "scss.js",
+     "line": 6
+    }
+   ],
+   "verdict": "breaks",
+   "weekly": 12868
+  },
+  {
+   "name": "@genesislcap/stylelint-config",
+   "kind": "config",
+   "version": "15.130.0",
+   "published": "2026-12-23T14:49:55.391Z",
+   "repository": "https://github.com/genesislcap/foundation-ui",
+   "peer": "^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 11672
+  },
+  {
+   "name": "stylelint-sass-render-errors",
+   "kind": "plugin",
+   "version": "4.2.0",
+   "published": "2026-09-16T08:29:49.782Z",
+   "repository": "https://github.com/niksy/stylelint-sass-render-errors",
+   "peer": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 11366
+  },
+  {
    "name": "@dreamsicle.io/stylelint-config-tailwindcss",
    "kind": "config",
    "version": "1.3.2",
@@ -1351,24 +1351,19 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 12951
+   "weekly": 11281
   },
   {
-   "name": "@primer/stylelint-config",
+   "name": "stylelint-config-react-native-styled-components",
    "kind": "config",
-   "version": "13.6.1",
-   "published": "2026-12-02T21:49:21.366Z",
-   "repository": "https://github.com/primer/stylelint-config",
-   "peer": null,
-   "peerOk": null,
+   "version": "0.7.0",
+   "published": "2024-02-23T02:35:00.043Z",
+   "repository": null,
+   "peer": "^9.5.0 || ^10.0.0 || ^11.0.0 || ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0",
+   "peerOk": false,
    "findings": [],
-   "verdict": "no-peer",
-   "preview": {
-    "tag": "next",
-    "version": "14.0.0-rc.8595d59",
-    "verdict": "ready"
-   },
-   "weekly": 12939
+   "verdict": "peer",
+   "weekly": 10789
   },
   {
    "name": "stylelint-a11y",
@@ -1405,60 +1400,36 @@
     }
    ],
    "verdict": "breaks",
-   "weekly": 11920
+   "weekly": 10637
   },
   {
-   "name": "stylelint-config-react-native-styled-components",
+   "name": "@primer/stylelint-config",
    "kind": "config",
-   "version": "0.7.0",
-   "published": "2024-02-23T02:35:00.043Z",
-   "repository": null,
-   "peer": "^9.5.0 || ^10.0.0 || ^11.0.0 || ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 11847
-  },
-  {
-   "name": "@genesislcap/stylelint-config",
-   "kind": "config",
-   "version": "15.130.0",
-   "published": "2026-12-23T14:49:55.391Z",
-   "repository": "https://github.com/genesislcap/foundation-ui",
-   "peer": "^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 11801
-  },
-  {
-   "name": "stylelint-sass-render-errors",
-   "kind": "plugin",
-   "version": "4.2.0",
-   "published": "2026-09-16T08:29:49.782Z",
-   "repository": "https://github.com/niksy/stylelint-sass-render-errors",
-   "peer": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 11366
-  },
-  {
-   "name": "@instructure/ui-stylelint-config",
-   "kind": "config",
-   "version": "8.56.4",
-   "published": "2024-10-03T12:43:18.629Z",
-   "repository": "https://github.com/instructure/instructure-ui",
+   "version": "13.6.1",
+   "published": "2026-12-02T21:49:21.366Z",
+   "repository": "https://github.com/primer/stylelint-config",
    "peer": null,
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
    "preview": {
-    "tag": "pr-snapshot",
-    "version": "8.56.5-pr-snapshot-1729546148514",
-    "verdict": "no-peer"
+    "tag": "next",
+    "version": "14.0.0-rc.8595d59",
+    "verdict": "ready"
    },
-   "weekly": 10582
+   "weekly": 10335
+  },
+  {
+   "name": "@icebreakers/stylelint-config",
+   "kind": "config",
+   "version": "6.0.11",
+   "published": "2026-12-22T06:10:58.051Z",
+   "repository": "https://github.com/icelib/repoctl",
+   "peer": "*",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 10248
   },
   {
    "name": "@jantimon/stylelint-enforce-pseudo-ampersand",
@@ -1497,21 +1468,57 @@
    "weekly": 9718
   },
   {
-   "name": "@jobber/stylelint-config",
+   "name": "stylelint-plugin-tailwindcss",
+   "kind": "plugin",
+   "version": "3.2.9",
+   "published": "2026-12-22T06:10:49.669Z",
+   "repository": "https://github.com/icelib/repoctl",
+   "peer": "*",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 8985
+  },
+  {
+   "name": "stylelint-no-px",
+   "kind": "plugin",
+   "version": "2.1.0",
+   "published": "2025-03-24T03:32:03.667Z",
+   "repository": "https://github.com/meowtec/stylelint-no-px",
+   "peer": ">= 16",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 8574
+  },
+  {
+   "name": "stylelint-config-concentric-order",
    "kind": "config",
-   "version": "0.7.4",
-   "published": "2026-05-27T17:02:29.882Z",
-   "repository": null,
-   "peer": "^16.2.1",
+   "version": "5.5.0",
+   "published": "2026-03-26T08:09:19.635Z",
+   "repository": "https://github.com/chaucerbao/stylelint-config-concentric-order",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "weekly": 8542
+  },
+  {
+   "name": "stylelint-taro-rn",
+   "kind": "plugin",
+   "version": "4.3.3",
+   "published": "2026-11-13T11:21:54.831Z",
+   "repository": "https://github.com/NervJS/taro",
+   "peer": "^16",
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
    "preview": {
-    "tag": "next",
-    "version": "0.7.5-JOB-174434-7ae5735.251",
+    "tag": "alpha",
+    "version": "4.4.0-alpha.2",
     "verdict": "peer"
    },
-   "weekly": 9618
+   "weekly": 8360
   },
   {
    "name": "stylelint-config-skyux",
@@ -1523,7 +1530,7 @@
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
-   "weekly": 9402
+   "weekly": 8318
   },
   {
    "name": "stylelint-no-browser-hacks",
@@ -1542,19 +1549,7 @@
     }
    ],
    "verdict": "check",
-   "weekly": 8639
-  },
-  {
-   "name": "stylelint-no-px",
-   "kind": "plugin",
-   "version": "2.1.0",
-   "published": "2025-03-24T03:32:03.667Z",
-   "repository": "https://github.com/meowtec/stylelint-no-px",
-   "peer": ">= 16",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 8558
+   "weekly": 8267
   },
   {
    "name": "stylelint-config-carbon",
@@ -1595,31 +1590,7 @@
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
-   "weekly": 7890
-  },
-  {
-   "name": "@icebreakers/stylelint-config",
-   "kind": "config",
-   "version": "6.0.11",
-   "published": "2026-12-22T06:10:58.051Z",
-   "repository": "https://github.com/icelib/repoctl",
-   "peer": "*",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 7641
-  },
-  {
-   "name": "stylelint-plugin-tailwindcss",
-   "kind": "plugin",
-   "version": "3.2.9",
-   "published": "2026-12-22T06:10:49.669Z",
-   "repository": "https://github.com/icelib/repoctl",
-   "peer": "*",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 7530
+   "weekly": 7494
   },
   {
    "name": "stylelint-suitcss",
@@ -1634,6 +1605,30 @@
    "weekly": 7482
   },
   {
+   "name": "@elecdeer/stylelint-rscss",
+   "kind": "config",
+   "version": "2.1.0",
+   "published": "2026-12-22T15:51:18.641Z",
+   "repository": "https://github.com/elecdeer/stylelint-rscss",
+   "peer": "^16.8.2 || ^17.0.0 || ^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 7463
+  },
+  {
+   "name": "@kong/stylelint-plugin-design-tokens",
+   "kind": "plugin",
+   "version": "2.1.0",
+   "published": "2026-12-10T16:35:51.197Z",
+   "repository": "https://github.com/Kong/design-tokens",
+   "peer": ">=14.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 7434
+  },
+  {
    "name": "stylelint-group-selectors",
    "kind": "plugin",
    "version": "1.0.10",
@@ -1644,18 +1639,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 7271
-  },
-  {
-   "name": "@lucca/stylelint-config-prisme",
-   "kind": "config",
-   "version": "22.2.0",
-   "published": "2026-12-14T08:52:03.203Z",
-   "repository": "https://github.com/LuccaSA/lucca-front",
-   "peer": "^17.16.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 6833
   },
   {
    "name": "stylelint-config-taro-rn",
@@ -1672,7 +1655,19 @@
     "version": "4.4.0-alpha.2",
     "verdict": "peer"
    },
-   "weekly": 6772
+   "weekly": 7054
+  },
+  {
+   "name": "@lucca/stylelint-config-prisme",
+   "kind": "config",
+   "version": "22.2.0",
+   "published": "2026-12-14T08:52:03.203Z",
+   "repository": "https://github.com/LuccaSA/lucca-front",
+   "peer": "^17.16.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 6833
   },
   {
    "name": "@ocho/stylelint-config",
@@ -1699,21 +1694,16 @@
    "weekly": 6597
   },
   {
-   "name": "stylelint-taro-rn",
+   "name": "stylelint-at-rule-no-children",
    "kind": "plugin",
-   "version": "4.3.3",
-   "published": "2026-11-13T11:21:54.831Z",
-   "repository": "https://github.com/NervJS/taro",
-   "peer": "^16",
-   "peerOk": false,
+   "version": "0.5.0",
+   "published": "2025-07-15T10:42:39.797Z",
+   "repository": null,
+   "peer": null,
+   "peerOk": null,
    "findings": [],
-   "verdict": "peer",
-   "preview": {
-    "tag": "alpha",
-    "version": "4.4.0-alpha.2",
-    "verdict": "peer"
-   },
-   "weekly": 6482
+   "verdict": "no-peer",
+   "weekly": 6528
   },
   {
    "name": "@ronilaukkarinen/stylelint-a11y",
@@ -1765,6 +1755,23 @@
    "weekly": 6251
   },
   {
+   "name": "@d-zero/stylelint-rules",
+   "kind": "plugin",
+   "version": "5.1.5",
+   "published": "2026-12-24T15:28:53.247Z",
+   "repository": "https://github.com/d-zero-dev/linters",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "preview": {
+    "tag": "alpha",
+    "version": "6.0.0-alpha.6",
+    "verdict": "no-peer"
+   },
+   "weekly": 5887
+  },
+  {
    "name": "stylelint-config-alphabetical-order",
    "kind": "config",
    "version": "3.1.0",
@@ -1777,6 +1784,30 @@
    "weekly": 5886
   },
   {
+   "name": "@d-zero/stylelint-config",
+   "kind": "config",
+   "version": "5.1.5",
+   "published": "2026-12-24T15:28:56.533Z",
+   "repository": "https://github.com/d-zero-dev/linters",
+   "peer": null,
+   "peerOk": null,
+   "findings": [
+    {
+     "rule": "removed-rule",
+     "severity": "error",
+     "file": "base.js",
+     "line": 23
+    }
+   ],
+   "verdict": "breaks",
+   "preview": {
+    "tag": "alpha",
+    "version": "6.0.0-alpha.6",
+    "verdict": "no-peer"
+   },
+   "weekly": 5868
+  },
+  {
    "name": "stylelint-config-moneyforward",
    "kind": "config",
    "version": "3.0.1",
@@ -1787,18 +1818,6 @@
    "findings": [],
    "verdict": "peer",
    "weekly": 5808
-  },
-  {
-   "name": "stylelint-at-rule-no-children",
-   "kind": "plugin",
-   "version": "0.5.0",
-   "published": "2025-07-15T10:42:39.797Z",
-   "repository": null,
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 5672
   },
   {
    "name": "stylelint-custom-processor-loader",
@@ -1822,7 +1841,7 @@
    "peerOk": null,
    "findings": [],
    "verdict": "no-peer",
-   "weekly": 5262
+   "weekly": 5237
   },
   {
    "name": "stylelint-copyright",
@@ -1855,18 +1874,6 @@
    "weekly": 5043
   },
   {
-   "name": "stylelint-gamut",
-   "kind": "plugin",
-   "version": "2.0.2",
-   "published": "2026-11-06T17:21:42.301Z",
-   "repository": "https://github.com/fpetrakov/stylelint-gamut",
-   "peer": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 5024
-  },
-  {
    "name": "stylelint-formatter-gitlab",
    "kind": "tool",
    "version": "1.0.2",
@@ -1896,18 +1903,6 @@
    ],
    "verdict": "silent",
    "weekly": 4801
-  },
-  {
-   "name": "@elecdeer/stylelint-rscss",
-   "kind": "config",
-   "version": "2.1.0",
-   "published": "2026-12-22T15:51:18.641Z",
-   "repository": "https://github.com/elecdeer/stylelint-rscss",
-   "peer": "^16.8.2 || ^17.0.0 || ^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 4691
   },
   {
    "name": "stylelint-no-indistinguishable-colors",
@@ -1995,6 +1990,18 @@
    "weekly": 4269
   },
   {
+   "name": "stylelint-config-ali",
+   "kind": "config",
+   "version": "3.0.0",
+   "published": "2026-04-01T07:20:14.603Z",
+   "repository": "https://github.com/alibaba/f2e-spec",
+   "peer": "^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 4198
+  },
+  {
    "name": "stylelint-require-units",
    "kind": "plugin",
    "version": "2.0.0",
@@ -2024,6 +2031,35 @@
    "weekly": 4037
   },
   {
+   "name": "@salesforce-ux/stylelint-plugin-slds",
+   "kind": "plugin",
+   "version": "0.5.3",
+   "published": "2025-09-04T07:03:29.328Z",
+   "repository": "https://github.com/salesforce-ux/slds-linter",
+   "peer": "^16.10.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 4036
+  },
+  {
+   "name": "@design-systems/stylelint-config",
+   "kind": "config",
+   "version": "4.15.4",
+   "published": "2023-08-23T21:32:01.012Z",
+   "repository": "https://github.com/intuit/design-systems-cli",
+   "peer": ">7.x",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "preview": {
+    "tag": "canary",
+    "version": "5.0.0--canary.729.20738.0",
+    "verdict": "ready"
+   },
+   "weekly": 3958
+  },
+  {
    "name": "stylelint-selector-no-empty",
    "kind": "plugin",
    "version": "1.0.9",
@@ -2036,18 +2072,6 @@
    "weekly": 3940
   },
   {
-   "name": "stylelint-config-ali",
-   "kind": "config",
-   "version": "3.0.0",
-   "published": "2026-04-01T07:20:14.603Z",
-   "repository": "https://github.com/alibaba/f2e-spec",
-   "peer": "^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 3924
-  },
-  {
    "name": "@projectwallace/stylelint-plugin",
    "kind": "plugin",
    "version": "1.1.1",
@@ -2058,18 +2082,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 3901
-  },
-  {
-   "name": "@atlaskit/stylelint-design-system",
-   "kind": "plugin",
-   "version": "5.1.6",
-   "published": "2026-12-19T07:09:00.864Z",
-   "repository": "https://bitbucket.org/atlassian/atlassian-frontend-mirror",
-   "peer": "^14 || ^15 || ^16 || ^17",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 3858
   },
   {
    "name": "stylelint-config-suitcss",
@@ -2249,45 +2261,16 @@
    "weekly": 3314
   },
   {
-   "name": "@d-zero/stylelint-config",
-   "kind": "config",
-   "version": "5.1.5",
-   "published": "2026-12-24T15:28:56.533Z",
-   "repository": "https://github.com/d-zero-dev/linters",
-   "peer": null,
-   "peerOk": null,
-   "findings": [
-    {
-     "rule": "removed-rule",
-     "severity": "error",
-     "file": "base.js",
-     "line": 23
-    }
-   ],
-   "verdict": "breaks",
-   "preview": {
-    "tag": "alpha",
-    "version": "6.0.0-alpha.6",
-    "verdict": "no-peer"
-   },
-   "weekly": 3303
-  },
-  {
-   "name": "@d-zero/stylelint-rules",
+   "name": "stylelint-gamut",
    "kind": "plugin",
-   "version": "5.1.5",
-   "published": "2026-12-24T15:28:53.247Z",
-   "repository": "https://github.com/d-zero-dev/linters",
-   "peer": null,
-   "peerOk": null,
+   "version": "2.0.2",
+   "published": "2026-11-06T17:21:42.301Z",
+   "repository": "https://github.com/fpetrakov/stylelint-gamut",
+   "peer": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0",
+   "peerOk": true,
    "findings": [],
-   "verdict": "no-peer",
-   "preview": {
-    "tag": "alpha",
-    "version": "6.0.0-alpha.6",
-    "verdict": "no-peer"
-   },
-   "weekly": 3230
+   "verdict": "ready",
+   "weekly": 3254
   },
   {
    "name": "@airfleet/stylelint-config-wordpress",
@@ -2345,25 +2328,6 @@
    "weekly": 2820
   },
   {
-   "name": "@bolt/stylelint-config",
-   "kind": "config",
-   "version": "5.5.0",
-   "published": "2022-08-18T19:52:22.554Z",
-   "repository": "https://github.com/bolt-design-system/bolt/tree/master/packages/configs/stylelint-config",
-   "peer": null,
-   "peerOk": null,
-   "findings": [
-    {
-     "rule": "removed-rule",
-     "severity": "error",
-     "file": "ideal.js",
-     "line": 265
-    }
-   ],
-   "verdict": "breaks",
-   "weekly": 2740
-  },
-  {
    "name": "@equisoft/stylelint-config",
    "kind": "config",
    "version": "6.0.3",
@@ -2391,18 +2355,6 @@
     "verdict": "no-peer"
    },
    "weekly": 2710
-  },
-  {
-   "name": "@morev/stylelint-testing-library",
-   "kind": "plugin",
-   "version": "1.3.0",
-   "published": "2026-12-13T11:51:13.177Z",
-   "repository": "https://github.com/MorevM/stylelint-testing-library",
-   "peer": ">=16",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 2706
   },
   {
    "name": "stylelint-plugin-rhythmguard",
@@ -2497,6 +2449,23 @@
    "weekly": 2536
   },
   {
+   "name": "@jobber/stylelint-config",
+   "kind": "config",
+   "version": "0.7.4",
+   "published": "2026-05-27T17:02:29.882Z",
+   "repository": null,
+   "peer": "^16.2.1",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "preview": {
+    "tag": "next",
+    "version": "0.7.5-JOB-174434-7ae5735.251",
+    "verdict": "peer"
+   },
+   "weekly": 2497
+  },
+  {
    "name": "@alfalab/stylelint-core-vars",
    "kind": "plugin",
    "version": "3.1.0",
@@ -2588,28 +2557,16 @@
    "weekly": 2285
   },
   {
-   "name": "@salesforce-ux/stylelint-plugin-slds",
+   "name": "@atlaskit/stylelint-design-system",
    "kind": "plugin",
-   "version": "0.5.3",
-   "published": "2025-09-04T07:03:29.328Z",
-   "repository": "https://github.com/salesforce-ux/slds-linter",
-   "peer": "^16.10.0",
+   "version": "5.1.6",
+   "published": "2026-12-19T07:09:00.864Z",
+   "repository": "https://bitbucket.org/atlassian/atlassian-frontend-mirror",
+   "peer": "^14 || ^15 || ^16 || ^17",
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
-   "weekly": 2257
-  },
-  {
-   "name": "@kashi-ui/stylelint-plugin",
-   "kind": "plugin",
-   "version": "2.40.0",
-   "published": "2026-12-24T18:41:37.536Z",
-   "repository": "https://github.com/Sepantapouya/Kashi",
-   "peer": "^16.0.0 || ^17.0.0 || ^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 2244
+   "weekly": 2239
   },
   {
    "name": "stylelint-config-airbnb",
@@ -2658,6 +2615,18 @@
    "findings": [],
    "verdict": "peer",
    "weekly": 2196
+  },
+  {
+   "name": "@morev/stylelint-testing-library",
+   "kind": "plugin",
+   "version": "1.3.0",
+   "published": "2026-12-13T11:51:13.177Z",
+   "repository": "https://github.com/MorevM/stylelint-testing-library",
+   "peer": ">=16",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 2195
   },
   {
    "name": "@blueprintjs/stylelint-plugin",
@@ -2744,6 +2713,18 @@
    "weekly": 2113
   },
   {
+   "name": "@kashi-ui/stylelint-plugin",
+   "kind": "plugin",
+   "version": "2.42.0",
+   "published": "2026-12-27T14:32:50.286Z",
+   "repository": "https://github.com/Sepantapouya/Kashi",
+   "peer": "^16.0.0 || ^17.0.0 || ^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 2101
+  },
+  {
    "name": "@readme/stylelint-config",
    "kind": "config",
    "version": "9.0.6",
@@ -2766,18 +2747,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 1995
-  },
-  {
-   "name": "stylelint-magic-numbers",
-   "kind": "plugin",
-   "version": "2.2.2",
-   "published": "2026-11-15T17:41:26.121Z",
-   "repository": "https://github.com/JuStTheDev/stylelint-magic-numbers",
-   "peer": "^16.0.0 || ^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 1993
   },
   {
    "name": "stylelint-plugin-ckeditor5-rules",
@@ -2823,16 +2792,16 @@
    "weekly": 1950
   },
   {
-   "name": "stylelint-config-neon-order",
-   "kind": "config",
-   "version": "1.0.0",
-   "published": "2024-03-18T16:54:21.066Z",
-   "repository": "https://github.com/bacher/stylelint-config-neon-order",
-   "peer": "^16.0.2",
-   "peerOk": false,
+   "name": "@cyclone-ui/stylelint-plugin",
+   "kind": "plugin",
+   "version": "0.0.170",
+   "published": "2026-12-27T17:03:39.975Z",
+   "repository": "https://github.com/storm-software/cyclone-ui",
+   "peer": null,
+   "peerOk": null,
    "findings": [],
-   "verdict": "peer",
-   "weekly": 1910
+   "verdict": "no-peer",
+   "weekly": 1898
   },
   {
    "name": "@workleap/stylelint-configs",
@@ -2905,25 +2874,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 1799
-  },
-  {
-   "name": "@newhighsco/stylelint-config",
-   "kind": "config",
-   "version": "5.0.3",
-   "published": "2026-12-19T20:10:08.713Z",
-   "repository": "https://github.com/newhighsco/config",
-   "peer": "^18",
-   "peerOk": true,
-   "findings": [
-    {
-     "rule": "locator-subpath",
-     "severity": "warning",
-     "file": "stylelint.config.js",
-     "line": 4
-    }
-   ],
-   "verdict": "check",
-   "weekly": 1713
   },
   {
    "name": "@1stg/stylelint-config",
@@ -3036,6 +2986,18 @@
    "weekly": 1629
   },
   {
+   "name": "stylelint-magic-numbers",
+   "kind": "plugin",
+   "version": "2.2.3",
+   "published": "2026-12-26T22:51:01.578Z",
+   "repository": "https://github.com/JuStTheDev/stylelint-magic-numbers",
+   "peer": "^16.0.0 || ^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 1607
+  },
+  {
    "name": "stylelint-rational-order-plugin",
    "kind": "config",
    "version": "1.0.2",
@@ -3094,61 +3056,6 @@
    "findings": [],
    "verdict": "no-peer",
    "weekly": 1472
-  },
-  {
-   "name": "@digest/stylelint-config",
-   "kind": "config",
-   "version": "4.15.0",
-   "published": "2026-09-04T20:52:01.886Z",
-   "repository": "https://gitlab.com/digested/node-digest",
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 1469
-  },
-  {
-   "name": "@isnotdefined/stylelint-plugin",
-   "kind": "plugin",
-   "version": "6.1.1",
-   "published": "2025-10-03T09:06:00.546Z",
-   "repository": "https://github.com/isnotdefinedcom/stylelint-plugin",
-   "peer": "^16",
-   "peerOk": false,
-   "findings": [
-    {
-     "rule": "context-fix",
-     "severity": "silent",
-     "file": "index.js",
-     "line": 286
-    },
-    {
-     "rule": "context-fix",
-     "severity": "silent",
-     "file": "index.js",
-     "line": 313
-    },
-    {
-     "rule": "context-fix",
-     "severity": "silent",
-     "file": "index.js",
-     "line": 334
-    },
-    {
-     "rule": "context-fix",
-     "severity": "silent",
-     "file": "index.js",
-     "line": 457
-    },
-    {
-     "rule": "context-fix",
-     "severity": "silent",
-     "file": "index.js",
-     "line": 478
-    }
-   ],
-   "verdict": "silent",
-   "weekly": 1455
   },
   {
    "name": "stylelint-config-rational-order-fix",
@@ -3383,18 +3290,6 @@
    "weekly": 1346
   },
   {
-   "name": "@cyclone-ui/stylelint-plugin",
-   "kind": "plugin",
-   "version": "0.0.163",
-   "published": "2026-12-25T13:39:08.792Z",
-   "repository": "https://github.com/storm-software/cyclone-ui",
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 1341
-  },
-  {
    "name": "@jahia/stylelint-config",
    "kind": "config",
    "version": "0.0.4",
@@ -3416,25 +3311,6 @@
    "peerOk": true,
    "findings": [],
    "verdict": "ready",
-   "weekly": 1296
-  },
-  {
-   "name": "@ivuorinen/stylelint-config",
-   "kind": "config",
-   "version": "1.4.17",
-   "published": "2026-11-29T04:28:52.063Z",
-   "repository": "https://github.com/ivuorinen/base-configs-stylelint",
-   "peer": "^17.0.0",
-   "peerOk": false,
-   "findings": [
-    {
-     "rule": "locator-subpath",
-     "severity": "warning",
-     "file": "scripts/postinstall.cjs",
-     "line": 57
-    }
-   ],
-   "verdict": "peer",
    "weekly": 1296
   },
   {
@@ -3529,21 +3405,23 @@
    "weekly": 1231
   },
   {
-   "name": "@design-systems/stylelint-config",
+   "name": "@newhighsco/stylelint-config",
    "kind": "config",
-   "version": "4.15.4",
-   "published": "2023-08-23T21:32:01.012Z",
-   "repository": "https://github.com/intuit/design-systems-cli",
-   "peer": ">7.x",
+   "version": "5.0.3",
+   "published": "2026-12-19T20:10:08.713Z",
+   "repository": "https://github.com/newhighsco/config",
+   "peer": "^18",
    "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "preview": {
-    "tag": "canary",
-    "version": "5.0.0--canary.729.20738.0",
-    "verdict": "ready"
-   },
-   "weekly": 1220
+   "findings": [
+    {
+     "rule": "locator-subpath",
+     "severity": "warning",
+     "file": "stylelint.config.js",
+     "line": 4
+    }
+   ],
+   "verdict": "check",
+   "weekly": 1221
   },
   {
    "name": "@swissquote/stylelint-config-swissquote",
@@ -3613,6 +3491,18 @@
    "weekly": 1142
   },
   {
+   "name": "stylelint-config-neon-order",
+   "kind": "config",
+   "version": "1.0.0",
+   "published": "2024-03-18T16:54:21.066Z",
+   "repository": "https://github.com/bacher/stylelint-config-neon-order",
+   "peer": "^16.0.2",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 1140
+  },
+  {
    "name": "stylelint-taro",
    "kind": "plugin",
    "version": "4.3.3",
@@ -3640,6 +3530,18 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 1123
+  },
+  {
+   "name": "@addmargins/stylelint-plugin",
+   "kind": "config",
+   "version": "0.2.1",
+   "published": "2026-12-18T14:40:35.817Z",
+   "repository": "https://github.com/addmargins/stylelint-plugin",
+   "peer": ">=16.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 1113
   },
   {
    "name": "@rootreeweb/linting",
@@ -3774,65 +3676,23 @@
    "weekly": 1045
   },
   {
-   "name": "@efficientcss/stylelint-config-ecss",
+   "name": "@justeat/stylelint-config-fozzie",
    "kind": "config",
-   "version": "1.0.0-beta-14",
-   "published": "2025-02-26T14:19:11.504Z",
-   "repository": "https://github.com/efficientcss/stylelint-config-ecss",
-   "peer": "^16.0.0",
+   "version": "3.2.0",
+   "published": "2022-09-21T12:14:56.159Z",
+   "repository": "https://github.com/justeat/stylelint-config-fozzie",
+   "peer": "14.x",
    "peerOk": false,
    "findings": [
     {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-content-float.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-flex-shorthand.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-not-class.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-position-sensitive.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-relative-width.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-selector-dimensions.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-selector-filename.js",
-     "line": 2
-    },
-    {
-     "rule": "postcss-import",
-     "severity": "warning",
-     "file": "plugins/ecss-width-100p.js",
-     "line": 2
+     "rule": "removed-rule",
+     "severity": "error",
+     "file": "index.js",
+     "line": 33
     }
    ],
-   "verdict": "peer",
-   "weekly": 1037
+   "verdict": "breaks",
+   "weekly": 1028
   },
   {
    "name": "@mate-academy/stylelint-config",
@@ -3927,18 +3787,6 @@
    "weekly": 937
   },
   {
-   "name": "stylelint-config-upleveled",
-   "kind": "config",
-   "version": "2.0.5",
-   "published": "2026-01-30T11:09:00.849Z",
-   "repository": "https://github.com/upleveled/stylelint-config-upleveled",
-   "peer": "^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 935
-  },
-  {
    "name": "@nice-move/stylelint-config",
    "kind": "config",
    "version": "0.11.5",
@@ -3949,30 +3797,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 931
-  },
-  {
-   "name": "@vyriy/stylelint-config",
-   "kind": "config",
-   "version": "0.11.1",
-   "published": "2026-12-11T21:03:43.102Z",
-   "repository": "https://github.com/evheniy/vyriy",
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 929
-  },
-  {
-   "name": "@sweetalert2/stylelint-config",
-   "kind": "config",
-   "version": "3.1.1",
-   "published": "2026-03-20T13:09:15.112Z",
-   "repository": "https://github.com/sweetalert2/stylelint-config",
-   "peer": "^16.16.0 | ^17.0.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 908
   },
   {
    "name": "stylelint-config-plus",
@@ -4009,6 +3833,18 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 887
+  },
+  {
+   "name": "stylelint-config-upleveled",
+   "kind": "config",
+   "version": "2.0.5",
+   "published": "2026-01-30T11:09:00.849Z",
+   "repository": "https://github.com/upleveled/stylelint-config-upleveled",
+   "peer": "^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 877
   },
   {
    "name": "@pega/stylelint-config",
@@ -4071,18 +3907,6 @@
    "findings": [],
    "verdict": "ready",
    "weekly": 850
-  },
-  {
-   "name": "@aarongoldenthal/stylelint-config-standard",
-   "kind": "config",
-   "version": "25.0.0",
-   "published": "2026-11-27T18:39:08.680Z",
-   "repository": "https://gitlab.com/gitlab-ci-utils/node/stylelint-config-standard",
-   "peer": "^18.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 843
   },
   {
    "name": "@dg-scripts/stylelint-config",
@@ -4202,18 +4026,6 @@
    "weekly": 811
   },
   {
-   "name": "stylelint-basebuilder",
-   "kind": "plugin",
-   "version": "3.7.4",
-   "published": "2026-12-13T17:11:42.195Z",
-   "repository": "https://github.com/Levdbas/stylelint-basebuilder",
-   "peer": "^18.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 807
-  },
-  {
    "name": "@mediamonks/stylelint-config",
    "kind": "config",
    "version": "1.8.1",
@@ -4291,6 +4103,25 @@
    "findings": [],
    "verdict": "peer",
    "weekly": 776
+  },
+  {
+   "name": "@astral/stylelint-config-styled",
+   "kind": "config",
+   "version": "3.0.1",
+   "published": "2025-06-27T07:28:22.598Z",
+   "repository": "https://git.astralnalog.ru/frontend.shared/stylelint-config",
+   "peer": "16.x.x",
+   "peerOk": false,
+   "findings": [
+    {
+     "rule": "locator-subpath",
+     "severity": "warning",
+     "file": "config.js",
+     "line": 26
+    }
+   ],
+   "verdict": "peer",
+   "weekly": 771
   },
   {
    "name": "@pro-vision/stylelint-config-pv",
@@ -4403,6 +4234,18 @@
    "weekly": 746
   },
   {
+   "name": "@nera-static/stan",
+   "kind": "config",
+   "version": "1.7.0",
+   "published": "2026-12-25T21:42:07.951Z",
+   "repository": "https://github.com/seebaermichi/nera-stan",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "weekly": 742
+  },
+  {
    "name": "stylelint-config-adidas",
    "kind": "config",
    "version": "3.1.0",
@@ -4483,18 +4326,6 @@
    "weekly": 729
   },
   {
-   "name": "@bn-digital/stylelint-config",
-   "kind": "config",
-   "version": "2.4.2",
-   "published": "2023-07-07T09:34:24.935Z",
-   "repository": "https://github.com/bn-digital/configs",
-   "peer": null,
-   "peerOk": null,
-   "findings": [],
-   "verdict": "no-peer",
-   "weekly": 728
-  },
-  {
    "name": "@sb1/stylelint-config-ffe",
    "kind": "config",
    "version": "102.0.21",
@@ -4513,18 +4344,6 @@
    "published": "2026-12-15T00:31:56.901Z",
    "repository": "https://github.com/htyf-mp-community/htyf-taro",
    "peer": "^16",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 706
-  },
-  {
-   "name": "stylelint-config-bod",
-   "kind": "config",
-   "version": "5.21.8",
-   "published": "2025-12-04T10:48:09.879Z",
-   "repository": "https://github.com/sabertazimi/bod",
-   "peer": "^16.0.0",
    "peerOk": false,
    "findings": [],
    "verdict": "peer",
@@ -4553,18 +4372,6 @@
    "findings": [],
    "verdict": "peer",
    "weekly": 700
-  },
-  {
-   "name": "super-configs",
-   "kind": "config",
-   "version": "1.26.1",
-   "published": "2026-10-10T04:14:12.761Z",
-   "repository": "https://github.com/ElJijuna/super-configs",
-   "peer": ">=16.0.0",
-   "peerOk": true,
-   "findings": [],
-   "verdict": "ready",
-   "weekly": 698
   },
   {
    "name": "stylelint-config-crisp",
@@ -4809,18 +4616,6 @@
    "weekly": 644
   },
   {
-   "name": "@digitalsilk/stylelint-config",
-   "kind": "config",
-   "version": "1.5.3",
-   "published": "2024-10-14T10:40:39.640Z",
-   "repository": "https://github.com/wpdigitalsilk/digitalsilk-stylelint-config",
-   "peer": "15.11.0",
-   "peerOk": false,
-   "findings": [],
-   "verdict": "peer",
-   "weekly": 634
-  },
-  {
    "name": "stylelint-config-cloudfour",
    "kind": "config",
    "version": "12.1.0",
@@ -4845,24 +4640,158 @@
    "weekly": 626
   },
   {
-   "name": "@justeat/stylelint-config-fozzie",
+   "name": "@pplancq/stylelint-config",
    "kind": "config",
-   "version": "3.2.0",
-   "published": "2022-09-21T12:14:56.159Z",
-   "repository": "https://github.com/justeat/stylelint-config-fozzie",
-   "peer": "14.x",
+   "version": "7.0.0",
+   "published": "2026-12-07T13:55:44.337Z",
+   "repository": "https://github.com/pplancq/dev-tools",
+   "peer": "^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 617
+  },
+  {
+   "name": "@boston-scientific/stylelint-config",
+   "kind": "config",
+   "version": "1.1.0",
+   "published": "2023-11-06T21:01:47.714Z",
+   "repository": "https://github.com/bos-sci/configs",
+   "peer": "^14.15.0",
    "peerOk": false,
    "findings": [
     {
      "rule": "removed-rule",
      "severity": "error",
      "file": "index.js",
-     "line": 33
+     "line": 47
     }
    ],
    "verdict": "breaks",
-   "weekly": 621
+   "weekly": 614
+  },
+  {
+   "name": "stylelint-config-valantic",
+   "kind": "config",
+   "version": "10.1.1",
+   "published": "2026-09-30T06:43:03.013Z",
+   "repository": "https://github.com/valantic/stylelint-config-valantic",
+   "peer": "^17.1.1",
+   "peerOk": false,
+   "findings": [
+    {
+     "rule": "locator-subpath",
+     "severity": "warning",
+     "file": "index.js",
+     "line": 7
+    }
+   ],
+   "verdict": "peer",
+   "weekly": 611
+  },
+  {
+   "name": "stylelint-config-dcos",
+   "kind": "config",
+   "version": "0.0.3",
+   "published": "2016-11-02T18:24:59.136Z",
+   "repository": "https://github.com/dcos/dcos-ui-common",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "weekly": 592
+  },
+  {
+   "name": "@kitschpatrol/shared-config",
+   "kind": "config",
+   "version": "8.15.0",
+   "published": "2026-11-19T20:21:38.021Z",
+   "repository": "https://github.com/kitschpatrol/shared-config",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "weekly": 588
+  },
+  {
+   "name": "@sourcegraph/stylelint-config",
+   "kind": "config",
+   "version": "1.4.1",
+   "published": "2025-11-12T16:30:48.514Z",
+   "repository": "https://github.com/sourcegraph/stylelint-config",
+   "peer": null,
+   "peerOk": null,
+   "findings": [],
+   "verdict": "no-peer",
+   "weekly": 587
+  },
+  {
+   "name": "@rws-aoa/stylelint-config",
+   "kind": "config",
+   "version": "5.1.0",
+   "published": "2026-12-10T08:15:35.752Z",
+   "repository": "https://github.com/RWS-NL/aoa-design-system",
+   "peer": "^16.23.1",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 586
+  },
+  {
+   "name": "stylelint-plugin-font",
+   "kind": "config",
+   "version": "1.1.7",
+   "published": "2026-08-20T23:01:51.758Z",
+   "repository": "https://github.com/Nick2bad4u/stylelint-plugin-font",
+   "peer": "^16.0.0 || ^17.14.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 583
+  },
+  {
+   "name": "@stanzilla/stylelint-config-rational-order",
+   "kind": "config",
+   "version": "0.1.5",
+   "published": "2022-06-09T14:45:51.045Z",
+   "repository": "https://github.com/constverum/stylelint-config-rational-order",
+   "peer": null,
+   "peerOk": null,
+   "findings": [
+    {
+     "rule": "locator-path",
+     "severity": "error",
+     "file": "config/extendedStylelintOrderConfig.js",
+     "line": 8
+    }
+   ],
+   "verdict": "breaks",
+   "weekly": 577
+  },
+  {
+   "name": "@pre.style/stylelint",
+   "kind": "plugin",
+   "version": "3.1.0-beta.0",
+   "published": "2026-12-26T21:30:20.427Z",
+   "repository": "https://github.com/soluml/pre.style",
+   "peer": "^18.0.0",
+   "peerOk": true,
+   "findings": [],
+   "verdict": "ready",
+   "weekly": 573
+  },
+  {
+   "name": "@wakamsha/stylelint-config",
+   "kind": "config",
+   "version": "4.1.1",
+   "published": "2026-06-10T03:30:36.521Z",
+   "repository": "https://github.com/wakamsha/frontend-tools",
+   "peer": "^16.13.0 || ^17.0.0",
+   "peerOk": false,
+   "findings": [],
+   "verdict": "peer",
+   "weekly": 568
   }
  ],
- "skipped": 13
+ "skipped": 11
 }

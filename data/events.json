@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "@astral/stylelint-config-styled",
+  "from": null,
+  "to": "peer",
+  "version": "3.0.1",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "@boston-scientific/stylelint-config",
+  "from": null,
+  "to": "breaks",
+  "version": "1.1.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "stylelint-config-valantic",
+  "from": null,
+  "to": "peer",
+  "version": "10.1.1",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "@rws-aoa/stylelint-config",
+  "from": null,
+  "to": "peer",
+  "version": "5.1.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "stylelint-plugin-font",
+  "from": null,
+  "to": "peer",
+  "version": "1.1.7",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "@stanzilla/stylelint-config-rational-order",
+  "from": null,
+  "to": "breaks",
+  "version": "0.1.5",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:41:10.319Z",
+  "name": "@wakamsha/stylelint-config",
+  "from": null,
+  "to": "peer",
+  "version": "4.1.1",
+  "kind": "added"
+ },
+ {
   "date": "2026-12-25T14:16:52.764Z",
   "name": "@elecdeer/stylelint-rscss",
   "from": "peer",
